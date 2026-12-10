@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="55%" stop-color="#131B36"/>
+      <stop offset="100%" stop-color="#090D1A"/>
+    </linearGradient>
+    <linearGradient id="leftFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="rightFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="topRidge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#C7D2FE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="4"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#818CF8" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="10 14"/>
+  <polygon points="104,148 184,116 256,336 256,412" fill="url(#leftFacet)"/>
+  <polygon points="408,148 328,116 256,336 256,412" fill="url(#rightFacet)"/>
+  <polygon points="104,148 184,116 226,232 162,212" fill="url(#topRidge)" opacity="0.35"/>
+  <polygon points="408,148 328,116 286,232 350,212" fill="url(#topRidge)" opacity="0.22"/>
+  <polygon points="256,112 308,196 256,282 204,196" fill="url(#coreGrad)"/>
+  <polygon points="256,112 308,196 256,204" fill="#A7F3D0" opacity="0.65"/>
+  <polygon points="256,112 204,196 256,204" fill="#ECFEFF" opacity="0.45"/>
+  <circle cx="256" cy="112" r="7" fill="#FFFFFF"/>
+  <circle cx="256" cy="412" r="6" fill="#93C5FD"/>
+</svg>
